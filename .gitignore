@@ -1,0 +1,5 @@
+# Local Netlify folder
+.netlify
+
+# Dependencies are installed by Netlify at deploy time
+node_modules
