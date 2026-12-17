@@ -1,0 +1,25 @@
+{
+  "id": "./index.html",
+  "name": "Semangat Sayang: Belajar Jepang",
+  "short_name": "日本語",
+  "description": "Belajar bahasa Jepang: kanji, hiragana, katakana, kuis dan game.",
+  "lang": "id",
+  "start_url": "./index.html?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c0f2e",
+  "theme_color": "#1c0f2e",
+  "categories": ["education"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Kanji", "short_name": "漢字", "url": "./index.html?t=k", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Kuis", "short_name": "Kuis", "url": "./index.html?t=q", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Game", "short_name": "Game", "url": "./index.html?t=g", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}

@@ -1,0 +1,7 @@
+# Tidak ada langkah build: situs statis + Netlify Functions.
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
